@@ -1,7 +1,10 @@
 # DiscLogg 
+![DiscLogg logo](src/assets/LogoForGithub.png)
+
 DiscLogg is a web app that allows you to log your physical media music collection: Cd, vinyl, cassetes whatever you own or collect.
 
-**Live Demo** [disclogg.netlify.app]
+**Live Demo:** [disclogg.netlify.app](https://disclogg.netlify.app)
+
 
 ##  Features
 
