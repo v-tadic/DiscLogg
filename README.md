@@ -1,16 +1,28 @@
-# React + Vite
+# DiscLogg 
+DiscLogg is a web app that allows you to log your physical media music collection: Cd, vinyl, cassetes whatever you own or collect.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Demo** [disclogg.netlify.app]
 
-Currently, two official plugins are available:
+##  Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add albums with a name, artist, release year and a cover image
+- Delete albums
+- See how many albums you have
+- It saves to your browser so it stays
 
-## React Compiler
+## Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+DiscLogg is built in React.js with vite. I used CSS for styling.
 
-## Expanding the ESLint configuration
+## How to run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You need node.js to run this project.
+
+```powershell
+git clone https://github.com/v-tadic/DiscLogg.git
+cd DiscLogg
+npm install
+npm run dev
+```
+
+Then open `http://localhost:5173` in your browser.
