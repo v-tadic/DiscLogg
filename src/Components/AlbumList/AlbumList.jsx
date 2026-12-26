@@ -3,6 +3,11 @@ import AlbumComponent from '../Album/Album'
 import styles from './AlbumList.module.css'
 
 function AlbumList({albums}){
+
+    if(albums.length === 0){
+        return <p className={styles.Empty}>No albums in your list</p>
+    }
+
     return (
       <>
         <div id="AlbumList" className={styles.List}>

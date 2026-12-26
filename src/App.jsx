@@ -5,24 +5,25 @@ import AlbumForm from './Components/AlbumForm/AlbumForm'
 import hybidTheoryCover from './assets/HybridTheory.jpg'
 import meteoraCover from './assets/meteora.png'
 import styles from './App.module.css'
+import { useEffect } from 'react'
 
 function App() {
-  const [albums, setAlbums] = useState([
-    {
-      id: 1,
-      name: 'Hybrid Theory',
-      artist: 'Linkin Park',
-      image: hybidTheoryCover,
-      year: 2000
-    },
-    {
-      id: 2,
-      name: 'Meteora',
-      artist: 'Linkin Park',
-      image: meteoraCover,
-      year: 2003
+  const[albums,setAlbums] = useState(() => {
+    try{ 
+      const albums = JSON.parse(localStorage.getItem('albums'))
+      if(albums){
+        return albums;
+      } else {
+        return [];
+      }
+    } catch(e){
+      console.log(e)
     }
-  ])
+  })
+
+  useEffect(() => {
+    localStorage.setItem('albums', JSON.stringify(albums))
+  }, [albums])
 
   function addAlbum(album) {
     setAlbums([...albums, album])
