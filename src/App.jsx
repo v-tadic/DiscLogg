@@ -5,6 +5,7 @@ import AlbumForm from './Components/AlbumForm/AlbumForm'
 import hybidTheoryCover from './assets/HybridTheory.jpg'
 import meteoraCover from './assets/meteora.png'
 import AlbumDetail from './Components/AlbumDetail/AlbumDetail'
+import Stats from './Components/Stats/Stats'
 import styles from './App.module.css'
 import { useEffect } from 'react'
 
@@ -50,6 +51,7 @@ function App() {
     <div className={styles.App}>
       <h1 className={styles.Title}>Disc<span>Logg</span></h1>
       <h2 className={styles.NumberOfAlbums}>Number of albums: {albums.length}</h2>
+      <Stats albums={albums}/>
       <AlbumForm addAlbum={addAlbum}/>
       <input className={styles.Search} placeholder="Search" value={search} onChange={(e) => setSearch(e.target.value)}/>
       <button className={styles.RandomButton} onClick={randomAlbum}>What should I listen to?</button>

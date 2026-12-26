@@ -1,0 +1,69 @@
+.Stats{
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 3px;
+    background-color: var(--album);
+}
+
+.Boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.Box{
+    flex: 1;
+    padding: 0.8rem;
+    border-radius: 3px;
+    background-color: var(--bg);
+}
+
+.Number{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.Label{
+    font-size: 0.7rem;
+    color: var(--text-light);
+}
+
+.Top{
+    margin: 1rem 0 0.6rem;
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.Top span{
+    font-weight: 500;
+    color: var(--text);
+}
+
+.Decades{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.Row{
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.Decade{
+    width: 3rem;
+    font-size: 0.7rem;
+    color: var(--text-light);
+}
+
+.Track{
+    flex: 1;
+}
+
+.Bar{
+    height: 0.6rem;
+    border-radius: 2px;
+    background-color: var(--accent);
+}
