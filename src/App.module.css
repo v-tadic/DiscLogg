@@ -16,3 +16,13 @@
 .NumberOfAlbums{
     color: var(--text-light);
 }
+
+.Search{
+    width: 100%;
+    margin-bottom: 1.5rem;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--album);
+    border-radius: 0.5rem;
+    background-color: var(--bg);
+    color: var(--text);
+}

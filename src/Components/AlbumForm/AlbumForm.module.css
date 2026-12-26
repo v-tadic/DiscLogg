@@ -52,3 +52,13 @@
     background-color: var(--accent);
     color: var(--bg);
 }
+
+.Description{
+    flex-basis: 100%;
+    resize: vertical;
+}
+
+.Label{
+    color: var(--text-light);
+    font-size: 0.8rem;
+}

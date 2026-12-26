@@ -4,10 +4,12 @@ import AlbumList from './Components/AlbumList/AlbumList'
 import AlbumForm from './Components/AlbumForm/AlbumForm'
 import hybidTheoryCover from './assets/HybridTheory.jpg'
 import meteoraCover from './assets/meteora.png'
+import AlbumDetail from './Components/AlbumDetail/AlbumDetail'
 import styles from './App.module.css'
 import { useEffect } from 'react'
 
 function App() {
+
   const[albums,setAlbums] = useState(() => {
     try{ 
       const albums = JSON.parse(localStorage.getItem('albums'))
@@ -21,6 +23,11 @@ function App() {
       return [];
     }
   })
+
+  const [selectedId, setSelectedId] = useState(null)
+  const selectedAlbum = albums.find((album) => album.id === selectedId)
+  const [search, setSearch] = useState('')
+  const filteredAlbums = albums.filter((album) => (album.name + album.artist).toLowerCase().includes(search.toLowerCase()))
 
   useEffect(() => {
     localStorage.setItem('albums', JSON.stringify(albums))
@@ -39,7 +46,9 @@ function App() {
       <h1 className={styles.Title}>Disc<span>Logg</span></h1>
       <h2 className={styles.NumberOfAlbums}>Number of albums: {albums.length}</h2>
       <AlbumForm addAlbum={addAlbum}/>
-      <AlbumList albums={albums} deleteAlbum={deleteAlbum}/>
+      <input className={styles.Search} placeholder="Search" value={search} onChange={(e) => setSearch(e.target.value)}/>
+            <AlbumList albums={filteredAlbums} deleteAlbum={deleteAlbum} openAlbum={setSelectedId}/>
+      {selectedAlbum && <AlbumDetail album={selectedAlbum} close={() => setSelectedId(null)}/>}
     </div>
   )
 }

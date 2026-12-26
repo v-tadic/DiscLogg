@@ -1,0 +1,62 @@
+.Overlay{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000b0;
+}
+
+.Modal{
+    position: relative;
+    width: 90%;
+    max-width: 40rem;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 2rem;
+    border-radius: 1rem;
+    background-color: var(--bg);
+}
+
+.Close{
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    border: none;
+    background: none;
+    color: var(--text-light);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.Images{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.Image{
+    width: 30%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.Disc{
+    border-radius: 50%;
+}
+
+.Name{
+    color: var(--text);
+}
+
+.Info{
+    margin: 0.3rem 0 1rem;
+    color: var(--accent);
+}
+
+.Description{
+    color: var(--text-light);
+    line-height: 1.5;
+    white-space: pre-wrap;
+}

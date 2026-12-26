@@ -8,6 +8,7 @@
    padding: 1rem;
    border-radius: 1rem;
    transition: transform 0.2s;
+   cursor: pointer;
 }
 
 .Card:hover{
