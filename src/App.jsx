@@ -41,12 +41,18 @@ function App() {
     setAlbums(albums.filter((album) => album.id !== id))
   }
 
+  function randomAlbum(){
+    if(albums.length === 0) return;
+    setSelectedId(albums[Math.floor(Math.random() * albums.length)].id)
+  }
+
   return (
     <div className={styles.App}>
       <h1 className={styles.Title}>Disc<span>Logg</span></h1>
       <h2 className={styles.NumberOfAlbums}>Number of albums: {albums.length}</h2>
       <AlbumForm addAlbum={addAlbum}/>
       <input className={styles.Search} placeholder="Search" value={search} onChange={(e) => setSearch(e.target.value)}/>
+      <button className={styles.RandomButton} onClick={randomAlbum}>What should I listen to?</button>
             <AlbumList albums={filteredAlbums} deleteAlbum={deleteAlbum} openAlbum={setSelectedId}/>
       {selectedAlbum && <AlbumDetail album={selectedAlbum} close={() => setSelectedId(null)}/>}
     </div>

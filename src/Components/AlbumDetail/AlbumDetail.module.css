@@ -44,6 +44,13 @@
 
 .Disc{
     border-radius: 50%;
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
 }
 
 .Name{
