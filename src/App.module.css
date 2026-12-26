@@ -1,0 +1,14 @@
+.App{
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.Title{
+    font-size: 2rem;
+    color: var(--text);
+}
+
+.Title span{
+    color: var(--accent);
+}
