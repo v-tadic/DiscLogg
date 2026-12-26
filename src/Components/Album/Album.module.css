@@ -32,3 +32,15 @@
     font-size: 0.7rem;
     color: var(--text-light)
 }
+
+.BottomPart{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.TrashIcon{
+    width: 1rem;
+    height: auto;
+}

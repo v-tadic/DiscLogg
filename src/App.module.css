@@ -12,3 +12,7 @@
 .Title span{
     color: var(--accent);
 }
+
+.NumberOfAlbums{
+    color: var(--text-light);
+}

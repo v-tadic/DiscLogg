@@ -2,7 +2,7 @@ import { useState } from "react";
 import AlbumComponent from '../Album/Album'
 import styles from './AlbumList.module.css'
 
-function AlbumList({albums}){
+function AlbumList({albums, deleteAlbum}){
 
     if(albums.length === 0){
         return <p className={styles.Empty}>No albums in your list</p>
@@ -14,10 +14,12 @@ function AlbumList({albums}){
             {albums.map((album) => (
             <AlbumComponent
                 key={album.id}
+                id={album.id}
                 image={album.image}
                 AlbumName={album.name}
                 Artist={album.artist}
                 year={album.year}
+                deleteAlbum={deleteAlbum}
             />
             ))}
         </div>

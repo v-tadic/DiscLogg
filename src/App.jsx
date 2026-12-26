@@ -18,6 +18,7 @@ function App() {
       }
     } catch(e){
       console.log(e)
+      return [];
     }
   })
 
@@ -29,11 +30,16 @@ function App() {
     setAlbums([...albums, album])
   }
 
+  function deleteAlbum(id){
+    setAlbums(albums.filter((album) => album.id !== id))
+  }
+
   return (
     <div className={styles.App}>
       <h1 className={styles.Title}>Disc<span>Logg</span></h1>
+      <h2 className={styles.NumberOfAlbums}>Number of albums: {albums.length}</h2>
       <AlbumForm addAlbum={addAlbum}/>
-      <AlbumList albums={albums}/>
+      <AlbumList albums={albums} deleteAlbum={deleteAlbum}/>
     </div>
   )
 }
